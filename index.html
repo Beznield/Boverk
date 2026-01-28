@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boverk Nigeria</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="logo"><a href="index.html">Boverk</a></div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="partnership.html">Partnership</a>
+      <a href="about.html">About</a>
+      <a href="payments.html">Payments</a>
+      <a href="#" id="openRegister">Register</a>
+    </nav>
+    <div class="nav-right">
+      <span class="search-icon" id="openSearch">🔍</span>
+      <div class="hamburger" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-nav" id="mobileNav">
+    <span class="close-btn" onclick="closeMobileMenu()">×</span>
+    <a href="#hero">Home</a>
+    <a href="contact.html">Contact</a>
+    <a href="partnership.html">Partnership</a>
+    <a href="about.html">About</a>
+    <a href="payments.html">Payments</a>
+    <a href="#" id="openRegisterMobile">Register</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="slide active" style="background-image:url('img/19.jpg');"></div>
+    <div class="slide" style="background-image:url('img/13.jpg');"></div>
+    <div class="slide" style="background-image:url('img/20.jpg');"></div>
+
+    <div class="hero-content" id="hero-text">
+      <h1>Learn to Code Young</h1>
+      <p>Join Boverk and build websites from scratch at any age.</p>
+    </div>
+    <!--static button (seperate from messages)-->
+    <div class="hero-btn-container">
+      <button class="hero-btn" id="heroRegister">Register Now</button>
+    </div>
+  </section>
+
+
+<!-- ===== AIM & MISSION ===== -->
+<section id="aim-mission">
+  <div class="aim-container">
+    <!-- Left Side: Text -->
+    <div class="aim-left">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to empower young learners with the skills they need to thrive in the tech-driven world.
+        We believe coding isn’t just for future developers; it builds logic, resilience, and innovation.
+        Through expert guidance and project-based learning, we help students grow into confident problem-solvers.
+        We also recruit teachers and staff for primary and secondary schools to strengthen education.
+      </p>
+
+      <h2>Our Aim</h2>
+      <p>
+        We aim to bridge the gap between education and the tech industry by making coding accessible, fun, 
+        and practical for young minds. Whether your child is just curious or already tech-savvy, we create 
+        a nurturing space where they can learn, experiment, and grow.
+      </p>
+    </div>
+
+    <!-- Right Side: Stats -->
+    <div class="aim-right">
+      <div class="stat">
+        <h3>120+</h3>
+        <p>Students Enrolled</p>
+      </div>
+      <div class="stat">
+        <h3>500+</h3>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat">
+        <h3>15+</h3>
+        <p>Schools Partnered</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ===== COURSES ===== -->
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="courses-grid">
+
+      <div class="course">
+        <div class="course-header">
+          <span>Web Development</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="course-body">
+          <p>Learn to build modern, responsive websites using HTML, CSS, JavaScript, and frameworks. Perfect for beginners to advanced learners.</p>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course-header">
+          <span>Mobile Apps</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="course-body">
+          <p>Create mobile apps for Android & iOS using beginner-friendly tools and advanced frameworks like React Native or Flutter.</p>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course-header">
+          <span>Game Development</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="course-body">
+          <p>Explore the world of game design and coding. Learn to create fun, interactive games while understanding game logic and graphics.</p>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course-header">
+          <span>AI Basics</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="course-body">
+          <p>Get introduced to Artificial Intelligence concepts in a simple, engaging way. Learn how AI powers apps, games, and more.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+    <!-- ===== TEAM ===== -->
+    <section id="team" class="team">
+      <h2>Meet Our Team</h2>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="img/40.jpg" alt="Jane Smith">
+          <h4>Bolaji Kolawole</h4>
+          <p>Founder & CEO</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+  
+        <div class="team-member">
+          <img src="img/12.jpg" alt="Sarah Lee">
+          <h4>Jessica Benson</h4>
+          <p>Program Coordinator</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+  
+        <div class="team-member">
+          <img src="img/40.jpg" alt="David Johnson">
+          <h4>Damilola Ogundare</h4>
+          <p>Mentor</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="testimonials">
+  <h2>What People Say</h2>
+
+  <div class="testimonial active">
+    <div class="testimonial-img">
+      <img src="img/30.jpg" alt="">
+    </div>
+    <p>"Boverk helped my son start coding at 13. Now he builds his own websites!"</p>
+    <h4>Sarah J. Olusola.</h4>
+    <small>New York, USA</small>
+  </div>
+
+  <div class="testimonial">
+    <div class="testimonial-img">
+      <img src="img/34.jpg" alt="">
+    </div>
+    <p>"Amazing mentors! They made mobile development fun and easy for me."</p>
+    <h4>Oluwatobi Kosofe.</h4>
+    <small>London, UK</small>
+  </div>
+
+  <div class="testimonial">
+    <div class="testimonial-img">
+      <img src="img/32.jpg" alt="">
+    </div>
+    <p>"Thanks to Boverk, our school now earns from every student enrolled!"</p>
+    <h4>Solomon P. Udoh.</h4>
+    <small>Lagos, Nigeria</small>
+  </div>
+
+  <div class="testimonial">
+    <div class="testimonial-img">
+      <img src="img/33.jpg" alt="">
+    </div>
+    <p>"Boverk teach my daughter AI development. Now she make her own projects."</p>
+    <h4>Zhou Youngsheng.</h4>
+    <small>Shanghai, China</small>
+  </div>
+
+  <div class="testimonial-nav">
+    <button onclick="prevTestimonial()"><strong><</strong></button>
+    <button onclick="nextTestimonial()"><strong>></strong></button>
+  </div>
+</section>
+
+
+
+<!-- ===== ORBIT SHOWCASE ===== -->
+<section id="orbit-showcase">
+  <h2>What Makes Us Different</h2>
+
+  <div class="orbit-container">
+    <div class="center-core" aria-hidden="true">🚀</div>
+
+    <!-- Orbit 1 (2 items) -->
+    <div class="orbit orbit1">
+      <div class="orbit-peg" style="--start: 0deg;">
+        <button class="orbit-item" data-title="Focused age range (10–19)" data-text="We don't try to teach everyone, we specialize in students aged 10 to 19. This allows us to tailor every lesson to fit their developmental stage and learning style." aria-label="Focused age range">🎓</button>
+      </div>
+      <div class="orbit-peg" style="--start: 180deg;">
+        <button class="orbit-item" data-title="Project-based learning" data-text="Students build real-world websites and apps not just complete expercises. By the end of each program, they have a portfolio to show off." aria-label="Project-based learning">💻</button>
+      </div>
+    </div>
+
+    <!-- Orbit 2 (3 items) -->
+    <div class="orbit orbit2">
+      <div class="orbit-peg" style="--start: 0deg;">
+        <button class="orbit-item" data-title="Creative + Technical balance" data-text="We teach both the logic of coding and the creativity of design, helping students think like both engineers and creators." aria-label="Creative and technical balance">🎨</button>
+      </div>
+      <div class="orbit-peg" style="--start: 120deg;">
+        <button class="orbit-item" data-title="Live, interactive tutoring" data-text="Unlike many pre-recorded courses, we offer live, instructor-led sessions with real-time feedback and personal guidance." aria-label="Live, interactive tutoring">🎤</button>
+      </div>
+      <div class="orbit-peg" style="--start: 240deg;">
+        <button class="orbit-item" data-title="Small classes & 1:1" data-text="Our small group sizes ensure personalized attention and better engagement, with 1:1 tutoring available for deeper support." aria-label="Small class sizes">👥</button>
+      </div>
+    </div>
+
+    <!-- Orbit 3 (2 items) -->
+    <div class="orbit orbit3">
+      <div class="orbit-peg" style="--start: 60deg;">
+        <button class="orbit-item" data-title="Mentorship from developers" data-text="Our tutors aren't just educators, they're experienced web developers who mentor students based on real industry practices." aria-label="Mentorship from developers">🧑‍💻</button>
+      </div>
+      <div class="orbit-peg" style="--start: 240deg;">
+        <button class="orbit-item" data-title="Flexible, 100% online" data-text="We're 100% online, so students can learn from anywhere, yet with the structure and accountability of a traditional classroom." aria-label="Flexible online">🌐</button>
+      </div>
+    </div>
+
+    <!-- Orbit 4 (2 items) -->
+    <div class="orbit orbit4">
+      <div class="orbit-peg" style="--start: 45deg;">
+        <button class="orbit-item" data-title="Confidence-first approach" data-text="Our mission isn't just to teach code, it's to build digital confidence. We help students overcome fear, embrace mistakes, and solve problems independently." aria-label="Confidence first">💪</button>
+      </div>
+      <div class="orbit-peg" style="--start: 225deg;">
+        <button class="orbit-item" data-title="Clear learning pathways" data-text="We guide students from beginner to advanced levels, while keeping parents and students updated on progress, achievements, and goals." aria-label="Learning pathways">🧭</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="orbit-details" id="orbitDetails" aria-live="polite">
+    <h3 id="orbitTitle">Hover a planet 🌍</h3>
+    <p id="orbitText">Discover what makes us unique!</p>
+  </div>
+</section>
+
+
+<!-- ===== BOVERK MEANING ===== -->
+<section id="boverk-meaning">
+  <h2>What Does BOVERK Stand For?</h2>
+  <div class="boverk-grid">
+    <div class="boverk-item" data-letter="B">
+      <h3>B – Building</h3>
+      <p>Developing and cultivating the skills and potential of young minds.</p>
+    </div>
+    <div class="boverk-item" data-letter="O">
+      <h3>O – Our</h3>
+      <p>Emphasizing the collective mission, focusing on both the individual and community of learners.</p>
+    </div>
+    <div class="boverk-item" data-letter="V">
+      <h3>V – Visionaries</h3>
+      <p>Encouraging forward-thinking, creativity, and the mindset of future innovators.</p>
+    </div>
+    <div class="boverk-item" data-letter="E">
+      <h3>E – to Engineer</h3>
+      <p>Representing technical skills, problem-solving and the ability to create and design.</p>
+    </div>
+    <div class="boverk-item" data-letter="R">
+      <h3>R – Revolutionary</h3>
+      <p>Highlighting the transformative power of technology and the impact students can make.</p>
+    </div>
+    <div class="boverk-item" data-letter="K">
+      <h3>K – Knowledge</h3>
+      <p>The foundation of learning, emphasizing the importance of education and expertise in tech.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== FAQ CHAT SECTION ===== -->
+<section id="faq-chat">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    
+    <div class="chat-window">
+      <!-- Chat messages will appear here dynamically -->
+      <div id="chatMessages"></div>
+
+      <!-- Load More / Close -->
+      <div class="chat-loadmore">
+        <button id="loadMoreChat">Load More</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== Our partners ===== -->
+   
+  <section id="partners">
+    <div class="container">
+      <h2>Our Partners</h2>
+  
+      <div class="partners-slider">
+        <div class="partners-track">
+          <!-- Original logos -->
+          <div class="partner"><img src="images/partner1.png" alt="Partner 1"></div>
+          <div class="partner"><img src="images/partner2.png" alt="Partner 2"></div>
+          <div class="partner"><img src="images/partner3.png" alt="Partner 3"></div>
+          <div class="partner"><img src="images/partner4.png" alt="Partner 4"></div>
+          <div class="partner"><img src="images/partner5.png" alt="Partner 5"></div>
+          <div class="partner"><img src="images/partner6.png" alt="Partner 6"></div>
+  
+          <!-- Duplicate logos for infinite loop -->
+          <div class="partner"><img src="images/partner1.png" alt="Partner 1"></div>
+          <div class="partner"><img src="images/partner2.png" alt="Partner 2"></div>
+          <div class="partner"><img src="images/partner3.png" alt="Partner 3"></div>
+          <div class="partner"><img src="images/partner4.png" alt="Partner 4"></div>
+          <div class="partner"><img src="images/partner5.png" alt="Partner 5"></div>
+          <div class="partner"><img src="images/partner6.png" alt="Partner 6"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+
+  <!-- ===== HERO BANNER (WITH FORM & COUNTDOWN) ===== -->
+  <section class="hero-banner">
+    <div class="hero-banner-overlay">
+      <div class="hero-banner-content">
+
+        <!-- LEFT SIDE: Form + Countdown -->
+        <div class="hero-left">
+          <h3>Register Now</h3>
+          <div id="countdown">
+            <span id="days">00</span>d :
+            <span id="hours">00</span>h :
+            <span id="minutes">00</span>m :
+            <span id="seconds">00</span>s
+          </div>
+
+          <form class="register-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Join Now</button>
+          </form>
+        </div>
+
+        <!-- RIGHT SIDE: Text -->
+        <div class="hero-right">
+          <h2>Don’t Miss Out!</h2>
+          <p>Be part of an exciting coding journey designed for teenagers. Limited seats available, register today and unlock your potential with Boverk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== FOOTER SECTION ===== -->
+<footer class="footer">
+  <div class="container footer-container">
+    
+    <!-- Column 1 -->
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="#partners">Our Partners</a></li>
+        <li><a href="#faq-chat">FAQs</a></li>
+        <li><a href="#orbit-showcase">Why Us?</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#team">Our Team</a></li>
+      </ul>
+    </div>
+    
+    <!-- Column 2 -->
+    <div class="footer-column">
+      <h3>Programs</h3>
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="privacy.html">Privacy &amp; Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Column 3 -->
+    <div class="footer-column">
+      <h3>Get Started</h3>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="payments.html">Payments</a></li>
+        <li><a href="partnership.html">Join Schools</a></li>
+        <li><a href="#" id="openRegister">Register</a></li>
+        <li><a href="about.html#tutors">Top Mentors</a></li>
+      </ul>
+    </div>
+    
+  </div>
+
+<!-- Social Media Section -->
+<div class="footer-social">
+  <h3>Follow Us</h3>
+  <div class="social-icons">
+    <a href="https://instagram.com/boverknig" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://tiktok.com/@boverknig" target="_blank" aria-label="TikTok">
+      <i class="fab fa-tiktok"></i>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61564648454379&mibextid=LQQJ4d" target="_blank" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://twitter.com/boverknig" target="_blank" aria-label="Twitter">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://youtube.com/@boverknig
+    " target="_blank" aria-label="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="https://boverk.substack.com" target="_blank" aria-label="Substack">
+      <i class="fas fa-envelope-open-text"></i>
+    </a>
+  </div>
+</div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 Boverk. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating Action Buttons -->
+<div class="floating-buttons">
+  <a href="https://wa.me/2348012345678" target="_blank" class="fab whatsapp" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button id="scrollDownBtn" type="button" class="fab scroll" aria-label="Scroll Down">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+</div>
+
+  <!-- ===== REGISTER MODAL ===== -->
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <span id="closeRegister" class="close-btn">×</span>
+      <h2>Register</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Date of Birth" required>
+        <input type="text" placeholder="Schools Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Phone" required>
+        <select>
+          <option>Choose Course</option>
+          <option>Web Development</option>
+          <option>Mobile Apps</option>
+          <option>Game Development</option>
+        </select>
+        <button type="submit">Register Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== SEARCH MODAL ===== -->
+  <div class="modal" id="searchModal">
+    <div class="modal-content search-box">
+      <span id="closeSearch" class="close-btn">×</span>
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Type to search...">
+        <button type="submit">➡</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boverk Nigeria</title>
+  <link rel="stylesheet" href="css/contact.css">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="logo"><a href="index.html">Boverk</a></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="partnership.html">Partnership</a>
+      <a href="about.html">About</a>
+      <a href="payments.html">Payments</a>
+      <a href="#" id="openRegister">Register</a>
+    </nav>
+    <div class="nav-right">
+      <span class="search-icon" id="openSearch">🔍</span>
+      <div class="hamburger" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-nav" id="mobileNav">
+    <span class="close-btn" onclick="closeMobileMenu()">×</span>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact</a>
+    <!-- <a href="#courses">Courses</a> -->
+    <a href="partnership.html">Partnership</a>
+    <a href="about.html">About</a>
+    <a href="payments.html">Payments</a>
+    <a href="#" id="openRegisterMobile">Register</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="slide active" style="background-image:url('img/3.jpg');"></div>
+
+    <div class="hero-content" id="hero-text">
+      <h1>Contact Us</h1>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+<section class="contact">
+    <div class="container">
+      
+      <!-- Contact Form (Left Side) -->
+      <div class="contact-form-wrapper">
+        <form class="contact-form">
+          
+          <!-- Full Name -->
+          <div class="form-group">
+            <input type="text" name="fullname" placeholder="Full Name" required>
+          </div>
+  
+          <!-- Email Address -->
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Email Address" required>
+          </div>
+  
+          <!-- Phone Number -->
+          <div class="form-group">
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+          </div>
+  
+          <!-- Parent or Student -->
+          <div class="form-group">
+            <select name="role" required>
+              <option value="">Are you a Parent or Student?</option>
+              <option value="parent">I am a Parent/Guardian</option>
+              <option value="student">I am a Student</option>
+            </select>
+          </div>
+  
+          <!-- Student Age Range -->
+          <div class="form-group">
+            <select name="age-range">
+              <option value="">Student’s Age Range</option>
+              <option value="10-12">10–14 years</option>
+              <option value="13-15">14–19 years</option>
+              <option value="16-19">19 years & Above</option>
+            </select>
+          </div>
+  
+          <!-- Reason for Contact -->
+          <div class="form-group">
+            <select name="reason" required>
+              <option value="">Reason for Contact</option>
+              <option value="general">General Inquiry</option>
+              <option value="course">Course Information</option>
+              <option value="support">Technical Support</option>
+              <option value="feedback">Feedback</option>
+              <option value="partnership">Partnership/Collaboration</option>
+            </select>
+          </div>
+  
+          <!-- Message -->
+          <div class="form-group">
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+  
+          <!-- Submit Button -->
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+  
+      <!-- Image (Right Side) -->
+      <div class="contact-image">
+        <img src="img/28.jpg" alt="Students learning at Boverk" />
+      </div>
+  
+    </div>
+  </section>
+  
+
+
+  
+  <!-- ===== Our partners ===== -->
+   
+  <section id="partners">
+    <div class="container">
+      <h2>Our Partners</h2>
+  
+      <div class="partners-slider">
+        <div class="partners-track">
+          <!-- Original logos -->
+          <div class="partner"><img src="images/partner1.png" alt="Partner 1"></div>
+          <div class="partner"><img src="images/partner2.png" alt="Partner 2"></div>
+          <div class="partner"><img src="images/partner3.png" alt="Partner 3"></div>
+          <div class="partner"><img src="images/partner4.png" alt="Partner 4"></div>
+          <div class="partner"><img src="images/partner5.png" alt="Partner 5"></div>
+          <div class="partner"><img src="images/partner6.png" alt="Partner 6"></div>
+  
+          <!-- Duplicate logos for infinite loop -->
+          <div class="partner"><img src="images/partner1.png" alt="Partner 1"></div>
+          <div class="partner"><img src="images/partner2.png" alt="Partner 2"></div>
+          <div class="partner"><img src="images/partner3.png" alt="Partner 3"></div>
+          <div class="partner"><img src="images/partner4.png" alt="Partner 4"></div>
+          <div class="partner"><img src="images/partner5.png" alt="Partner 5"></div>
+          <div class="partner"><img src="images/partner6.png" alt="Partner 6"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+
+  <!-- ===== HERO BANNER (WITH FORM & COUNTDOWN) ===== -->
+  <section class="hero-banner">
+    <div class="hero-banner-overlay">
+      <div class="hero-banner-content">
+
+        <!-- LEFT SIDE: Form + Countdown -->
+        <div class="hero-left">
+          <h3>Register Now</h3>
+          <div id="countdown">
+            <span id="days">00</span>d :
+            <span id="hours">00</span>h :
+            <span id="minutes">00</span>m :
+            <span id="seconds">00</span>s
+          </div>
+
+          <form class="register-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Join Now</button>
+          </form>
+        </div>
+
+        <!-- RIGHT SIDE: Text -->
+        <div class="hero-right">
+          <h2>Don’t Miss Out!</h2>
+          <p>Be part of an exciting coding journey designed for teenagers. Limited seats available, register today and unlock your potential with Boverk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- ===== FOOTER SECTION ===== -->
+<footer class="footer">
+  <div class="container footer-container">
+    
+    <!-- Column 1 -->
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="#partners">Our Partners</a></li>
+        <li><a href="index.html#faq-chat">FAQs</a></li>
+        <li><a href="index.html#orbit-showcase">Why Us?</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+        <li><a href="index.html#team">Our Team</a></li>
+      </ul>
+    </div>
+    
+    <!-- Column 2 -->
+    <div class="footer-column">
+      <h3>Programs</h3>
+      <ul>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="privacy.html">Privacy &amp; Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Column 3 -->
+    <div class="footer-column">
+      <h3>Get Started</h3>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="payments.html">Payments</a></li>
+        <li><a href="partnership.html">Join Schools</a></li>
+        <li><a href="#" id="heroRegister">Register</a></li>
+        <li><a href="about.html#tutors">Top Mentors</a></li>
+      </ul>
+    </div>
+    
+  </div>
+
+<!-- Social Media Section -->
+<div class="footer-social">
+  <h3>Follow Us</h3>
+  <div class="social-icons">
+    <a href="https://instagram.com/boverknig" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://tiktok.com/@boverknig" target="_blank" aria-label="TikTok">
+      <i class="fab fa-tiktok"></i>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61564648454379&mibextid=LQQJ4d" target="_blank" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://twitter.com/boverknig" target="_blank" aria-label="Twitter">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://youtube.com/@boverknig
+    " target="_blank" aria-label="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="https://boverk.substack.com" target="_blank" aria-label="Substack">
+      <i class="fas fa-envelope-open-text"></i>
+    </a>
+  </div>
+</div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 Boverk. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating Action Buttons -->
+<div class="floating-buttons">
+  <a href="https://wa.me/2348012345678" target="_blank" class="fab whatsapp" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button id="scrollDownBtn" type="button" class="fab scroll" aria-label="Scroll Down">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+</div>
+
+  <!-- ===== REGISTER MODAL ===== -->
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <span id="closeRegister" class="close-btn">×</span>
+      <h2>Register</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Date of Birth" required>
+        <input type="text" placeholder="Schools Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Phone" required>
+        <select>
+          <option>Choose Course</option>
+          <option>Web Development</option>
+          <option>Mobile Apps</option>
+          <option>Game Development</option>
+        </select>
+        <button type="submit">Register Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== SEARCH MODAL ===== -->
+  <div class="modal" id="searchModal">
+    <div class="modal-content search-box">
+      <span id="closeSearch" class="close-btn">×</span>
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Type to search...">
+        <button type="submit">➡</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>
